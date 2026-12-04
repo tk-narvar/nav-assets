@@ -1,6 +1,6 @@
 {
-  "version": "v0.12.0",
+  "version": "v0.12.1",
   "released": "2026-12-04",
-  "notes": "Nav now tells you when a newer version is out.",
+  "notes": "Update pop-up waits 30 seconds before Later; Settings > About shows your Nav version.",
   "url": "https://narvar.atlassian.net/wiki/spaces/~712020e41c7b955547412a83cd631d7977075c/pages/4810440828/Nav"
 }
